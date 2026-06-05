@@ -14,6 +14,7 @@ env:
 before_build_commands:
   ## removal of default user 'ubuntu'
   - chmod +x bin/removal_default_user
+  - curl -L https://gitlab.com/gitlab-org/cli/-/releases/v1.101.0/downloads/glab_1.101.0_linux_amd64.deb -o glab.deb
 
 packages:
   - bash
@@ -37,6 +38,12 @@ packages:
 
 custom_repos: []
 
+copy:
+  - source: bin/removal_default_user
+    destination: /tmp/removal_default_user
+  - source: glab.deb
+    destination: /tmp/glab.deb
+
 extra_commands:
   - ./tmp/removal_default_user
   - |
@@ -52,10 +59,8 @@ extra_commands:
         requests \
         testinfra
   - ansible --version
-
-copy:
-  - source: bin/removal_default_user
-    destination: /tmp/removal_default_user
+  - dpkg -i /tmp/glab.deb
+  - glab version
 
 user:
   name: nonroot
