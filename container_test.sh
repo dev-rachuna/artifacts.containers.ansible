@@ -5,3 +5,4 @@ echo "🧪 Testing ansible container image"
 ansible --version
 molecule --version
 ansible-lint --version
+glab version
