@@ -10,6 +10,12 @@
 
 * Patch management 2026-06-15 ([d7c9137](https://gitlab.com/dev.rachuna/artifacts/containers/ansible/commit/d7c913797f55e7276cfdae09ba3bdf249747c1b7))
 
+## [1.3.1](https://gitlab.com/dev.rachuna/artifacts/containers/ansible/compare/1.3.0...1.3.1) (2026-06-15)
+
+### 🐛 Bug Fixes 🐛
+
+* Patch management 2026-06-15 ([d7c9137](https://gitlab.com/dev.rachuna/artifacts/containers/ansible/commit/d7c913797f55e7276cfdae09ba3bdf249747c1b7))
+
 ## [1.3.0](https://gitlab.com/dev.rachuna/artifacts/containers/ansible/compare/1.2.0...1.3.0) (2026-06-05)
 
 ### ✨ Features ✨
